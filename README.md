@@ -35,10 +35,11 @@ struct RanjanBhakta: Developer {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,xcode,firebase,git,github,figma,apple,vscode&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=swift,firebase,git,github,figma,apple,vscode&perline=8" alt="Tech stack" />
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" />
 <img src="https://img.shields.io/badge/SwiftUI-0A84FF?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
 <img src="https://img.shields.io/badge/PhotoKit-30D158?style=for-the-badge&logo=apple&logoColor=white" alt="PhotoKit" />
 <img src="https://img.shields.io/badge/Swift_Charts-FF9F0A?style=for-the-badge&logo=apple&logoColor=white" alt="Swift Charts" />
@@ -51,19 +52,10 @@ struct RanjanBhakta: Developer {
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/ranjanbhakta06/lenscribe">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ranjanbhakta06&repo=lenscribe&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/ranjanbhakta06/FigmaToSwiftUI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ranjanbhakta06&repo=FigmaToSwiftUI&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
 | 🌟 Project | 💡 What it does |
 |---|---|
+| **[Lenscribe](https://github.com/ranjanbhakta06/lenscribe)** | SwiftUI photo app — EXIF data, stylised frames, AI captions |
+| **[FigmaToSwiftUI](https://github.com/ranjanbhakta06/FigmaToSwiftUI)** | SwiftUI screens recreated from Figma community designs |
 | **Mudra** | Expense tracker with a fully local Apple Intelligence pipeline — photo of a bill → structured JSON via Foundation Models → split between people |
 | **Dealete** | Photo-cleanup app — swipe right to keep, left to delete, stacked cards, haptics, review-before-delete |
 | **ActiveBurns** | Fitness app — steps, calories, exercise goals with Swift Charts |
@@ -74,16 +66,13 @@ struct RanjanBhakta: Developer {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ranjanbhakta06&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjanbhakta06&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ranjanbhakta06&theme=tokyonight" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ranjanbhakta06&theme=tokyonight" height="200" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ranjanbhakta06&theme=tokyonight" height="200" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=ranjanbhakta06&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ranjanbhakta06&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
