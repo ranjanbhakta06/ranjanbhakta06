@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,50:BF5AF2,100:FF375F&height=220&section=header&text=Ranjan%20Bhakta&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=iOS%20Developer%20%E2%80%A2%20Swift%20%26%20SwiftUI&descAlignY=58&descSize=20" width="100%" />
+<img src="assets/banner.svg" width="100%" alt="Ranjan Bhakta — iOS Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=BF5AF2&center=true&vCenter=true&width=720&lines=Sole+iOS+Developer+%40+FluentFeed+%F0%9F%9A%80;Building+native+SwiftUI+experiences;On-device+AI+with+Apple+Foundation+Models;Turning+ideas+into+apps+people+love" alt="Typing SVG" />
 
@@ -93,6 +93,6 @@ struct RanjanBhakta: Developer {
 
 ### 💬 Open to iOS Developer roles & internships — let's build something out of this world 🌠
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF375F,50:BF5AF2,100:0A84FF&height=120&section=footer" width="100%" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>
