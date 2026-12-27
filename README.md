@@ -35,7 +35,7 @@ struct RanjanBhakta: Developer {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=swift,firebase,git,github,figma,apple,vscode&perline=8" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=swift,firebase,git,github,figma,apple&perline=8" alt="Tech stack" />
 
 <br/><br/>
 
